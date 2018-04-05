@@ -1,0 +1,2 @@
+# Höfundur:
+## Davíð Bjarki Jónsson

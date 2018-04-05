@@ -1,1 +1,1 @@
-# Höfundur: Davíð Bjarki Jónsson
+## Höfundur: Davíð Bjarki Jónsson

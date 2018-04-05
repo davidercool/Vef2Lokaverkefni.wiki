@@ -1,3 +1,3 @@
-## Höfundur: Davíð Bjarki Jónsson
+## Höfundar: Davíð Bjarki Jónsson & Benedikt Aron Sigurþórsson
 
-### ég mun gera allt
+### Verkefnasplit óákveðið

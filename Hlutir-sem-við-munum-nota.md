@@ -5,3 +5,4 @@
 * mikið meira af Wikipedia API
 * cookies
 * database
+* Javascript

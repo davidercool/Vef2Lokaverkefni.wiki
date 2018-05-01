@@ -4,6 +4,7 @@
 
 ## Davíð:
 * API
+* Javascript
 * Framendi
 
 ## Benedikt:

@@ -4,7 +4,7 @@ Verkefnalýsing: [Link](Verkefnalýsing)
 
 Höfundar & samvinna: [Link](Höfundar&samvinna)
 
-Tæknileg atriði: [Link]()
+Tæknileg atriði: [Link](Tæknileg-Atriði)
 
 Heimildir: [Link]()
 

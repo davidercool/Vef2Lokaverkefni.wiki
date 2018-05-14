@@ -6,7 +6,7 @@ Javascript hlutinn á þessu verkefni var bæði notaður fyrir search result fi
 
 # Ég (Davíð) gerði ALLT javascript sem kom í þessu verkefni
 
-## [Link á droplet](http://166.144.87.133)
+## [Link á droplet](http://167.99.214.175)
 
 Í þessu verkefni var javascript aðallega notað til að setja upp kerfi sem getur filterað í gegnum search results.
 

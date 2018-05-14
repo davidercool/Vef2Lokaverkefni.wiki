@@ -11,7 +11,7 @@
       Skilgreining á upplýsingum um submissions (translations) af Page klasanum
 * #### Handler
 
-  Handler er nafn klasans sem að sér um öll gögnin í verkefninu og er það í honum þar sem að svona 30% af öllum python kóða í verkefninu situr, klasinn hefur nothæf föll eins og:
+  Handler er nafn klasans sem að sér um öll gögnin í verkefninu og er það í honum þar sem að svona 30% af öllum python kóða í verkefninu situr. Handler klasinn hagar sér eins og milliliður á milli notandans og raw json skránna þar sem að í hvert skipti sem að hann sækir og tekur við gögnum þá er hann að lesa og skrá í json skrárnar. Klasinn hefur nothæf föll eins og:
     * ##### evaluated_users()
         Skilar lista af öllum skráðum notendum.
     * ##### evaluated_pages()
@@ -37,5 +37,3 @@
     * ##### get_submission()
         Sækir submission (translation)
     * ##### etc...
-    
-  Handler klasinn hagar sér eins og milliliður á milli notandans og raw json skránna þar sem að í hvert skipti sem að hann sækir og tekur við gögnum þá er hann að lesa og skrá í json skrárnar.

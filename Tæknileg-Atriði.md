@@ -1,5 +1,14 @@
 # Tæknileg atriði
 ### Data structure
+* Gagnaklasar
+
+  Öll gögn sem við geymdum voru aðalega skilgreind sem þrír klasar:
+  * ##### Page
+      Skilgreining á upplýsingum um Wikipedia síður
+  * ##### User
+      Skilgreining á upplýsingum um notendur síðunnar
+  * ##### Submission
+      Skilgreining á upplýsingum um submissions (translations) af Page klasanum
 * #### Handler
 
   Handler er nafn klasans sem að sér um öll gögnin í verkefninu og er það í honum þar sem að svona 30% af öllum python kóða í verkefninu situr, klasinn hefur nothæf föll eins og:

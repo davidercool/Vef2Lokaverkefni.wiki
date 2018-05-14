@@ -19,3 +19,5 @@ svo er aðeins meira sem finna má [hér](https://github.com/davidercool/Vef2Lok
 ### Heimild: https://refreshless.com/nouislider/
 
 Það mætti hafa verið miklu betri og flóknari kóði fyrir display síðuna, en það fóru aðeins of margir klukkutímar í að fá js síðunna fyrir search results til að virka, þannig að það var ekki tími til þess. það var eitthvað mikið vesen að fá gögnin til að vera í réttu formatti, og að ná að koma þeim á réttann stað með aðferð sem er ekki of heimskuleg.
+
+## Video: [Link](https://www.youtube.com/watch?v=VqzzaE0aWj4)

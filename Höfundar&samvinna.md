@@ -3,7 +3,6 @@
 ### Verkefnasplit óákveðið
 
 ## Davíð:
-* API
 * Javascript
 * Framendi
 

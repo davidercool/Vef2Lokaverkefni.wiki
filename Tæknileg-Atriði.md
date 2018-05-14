@@ -4,8 +4,7 @@
 
   Handler er nafn klasans sem að sér um öll gögnin í verkefninu og er það í honum þar sem að svona 30% af öllum python kóða í verkefninu situr, klasinn hefur nothæf föll eins og:
     * ##### evaluated_users()
-
-        asdasdasd
+        Skilar lista of öllum skráðum notendum.
     * ##### evaluated_pages()
     * ##### evaluated_submissions()
     * ##### add_user()

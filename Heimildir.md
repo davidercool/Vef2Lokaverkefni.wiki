@@ -6,6 +6,6 @@ Höfundar & samvinna: [Link](Höfundar&samvinna)
 
 Tæknileg atriði: [Link](Tæknileg-Atriði)
 
-Heimildir: [Link]()
+Heimildir: [Link](Heimildir)
 
-Samantekt: [Link]()
+Samantekt: [Link](Samantekt)

@@ -1,11 +1,5 @@
-Welcome to the Vef2Lokaverkefni wiki!
-
-Verkefnalýsing: [Link](Verkefnalýsing)
-
-Höfundar & samvinna: [Link](Höfundar&samvinna)
-
-Tæknileg atriði: [Link](Tæknileg-Atriði)
-
-Heimildir: [Link](Heimildir)
-
-Samantekt: [Link](Samantekt)
+https://refreshless.com/nouislider/
+https://stackoverflow.com/
+https://www.digitalocean.com/
+http://flask.pocoo.org/
+https://semantic-ui.com/

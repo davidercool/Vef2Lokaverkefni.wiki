@@ -1,0 +1,2 @@
+Eins og sést í videóinu þá er hellingur af semantic notkun á vefnum okkar.
+Á hverri einustu síðu er semantic navbar, svo er login og signup síðan með semantic form, og svo eru fleiri semantic takkar út um allt

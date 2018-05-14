@@ -1,11 +1,11 @@
 Welcome to the Vef2Lokaverkefni wiki!
 
-Verkefnalýsing: []()
+Verkefnalýsing: [Link](Verkefnalýsing)
 
-Höfundar & samvinna: []()
+Höfundar & samvinna: [Link]()
 
-Tæknileg atriði: []()
+Tæknileg atriði: [Link]()
 
-Heimildir: []()
+Heimildir: [Link]()
 
-Samantekt: []()
+Samantekt: [Link]()
